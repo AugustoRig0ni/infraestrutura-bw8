@@ -4,7 +4,7 @@ const equipamentos = [
     { nome: "Monitores", quantidade: 6},
     { nome: "Computadores", quantidade: 4},
     { nome: "Macs", quantidade: 4},
-    { nome: "HD", quantidade: 15},
+    { nome: "HDS", quantidade: 15},
 ];
 
 function pesquisarEquipamento(event) {

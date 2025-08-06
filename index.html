@@ -11,13 +11,21 @@
     <h1>INFRAESTRUTURA BW8</h1>
 
     <form id="Equipamentos" autocomplete="off">
-        <label for="Equipamento" >Equipamento</label>
-        <input type="text" id="Equipamento" name="Equipamento" required>
-        
-         <button type="submit">Pesquisar</button>   
-    </form>
+    <label for="Equipamento">Equipamento</label>
+    <select id="Equipamento" required>
+        <option value="">Escolha um equipamento</option>
+        <option value="Teclados">Teclado</option>
+        <option value="Mouses">Mouse</option>
+        <option value="Monitores">Monitores</option>
+        <option value="Computadores">Computadores</option>
+        <option value="Macs">Macs</option>
+         <option value="HDS">HDS</option>
+    </select>
+    
+    <button type="submit">Pesquisar</button>   
+</form>
 
-        <div id="resultado"></div>
+<div id="resultado"></div>
     
     <script src="funcoes.js"></script>
 </body>
